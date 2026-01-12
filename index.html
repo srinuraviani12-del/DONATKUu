@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>DonatKu - Donat Lezat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+    <img src="img/logo.donat.jfif" alt="Logo DonatKu" class="logo">
+    <h1>DonatKu</h1>
+    <nav>
+    <a href="beranda.html" onclick="showPage('beranda')">Beranda</a>
+    <a href="produk.html" onclick="showPage('produk')">Produk</a>
+    <a href="kontak.html" onclick="showPage('kontak')">Kontak</a>
+</nav>
+</header>
+
+<section class="hero">
+    <h2>Donat Lezat, Fresh Setiap Hari</h2>
+    <p>Nikmati berbagai varian donat dengan rasa premium</p>
+    <button class="btn-pesan" onclick="alert('BISA DIKLIK')">
+        Pesan Sekarang
+    </button>
+</section>
+
+
+</section>
+
+<section class="produk" id="produk">
+    <h2>Menu Donat</h2>
+    <div class="produk-list">
+        <div class="card">
+            <img src="img/dn1.jfif" alt="Donat Coklat">
+            <h3>Donat Coklat</h3>
+            <p>Rp 8.000</p>
+            <button onclick="tambahKeranjang('Donat Coklat', 8000)">
+            Tambah
+            </button>
+        </div>
+        <div class="card">
+            <img src="img/dn2.jfif" alt="Donat Stroberi">
+            <h3>Donat Matcha</h3>
+            <p>Rp 9.000</p>
+            <button onclick="tambahKeranjang('Donat Coklat', 9000)">
+            Tambah
+           </button>
+        </div>
+        <div class="card">
+            <img src="img/dn3.jfif" alt="Donat Keju">
+            <h3>Donat Tiramisu</h3>
+            <p>Rp 10.000</p>
+            <button onclick="tambahKeranjang('Donat Coklat', 10000)">
+            Tambah
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer id="kontak">
+    <p>© 2026 DonatKu | WhatsApp: 08xxxxxxxxxx</p>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>
